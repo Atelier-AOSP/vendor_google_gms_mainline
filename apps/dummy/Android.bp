@@ -19,6 +19,11 @@ android_app {
 }
 
 android_app {
+    name: "BluetoothGoogleOverlay",
+    sdk_version: "system_current",
+}
+
+android_app {
     name: "GoogleCellBroadcastApp",
     sdk_version: "system_current",
 }
@@ -55,6 +60,11 @@ android_app {
 
 android_app {
     name: "PhotopickerGoogle",
+    sdk_version: "system_current",
+}
+
+android_app {
+    name: "SignatureGoogle",
     sdk_version: "system_current",
 }
 

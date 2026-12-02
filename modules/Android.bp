@@ -44,7 +44,10 @@ prebuilt_apex {
 prebuilt_apex {
     name: "com.google.android.bt",
     apex_name: "com.android.bt",
-    apps: ["BluetoothGoogle"],
+    apps: [
+        "BluetoothGoogle",
+        "BluetoothGoogleOverlay",
+    ],
     owner: "google",
     src: "com.google.android.bt.apex",
     overrides: ["com.android.bt"],
@@ -160,6 +163,7 @@ prebuilt_apex {
     apps: [
         "MediaProviderGoogle",
         "PhotopickerGoogle",
+        "SignatureGoogle",
     ],
     owner: "google",
     src: "com.google.android.mediaprovider.apex",
